@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #22c55e;
+  --accent: #eab308;
+}
+
+body {
+  font-feature-settings: "tnum";
+}
+
+/* Crypto Dashboard Styles */
+.card {
+  @apply bg-zinc-900 border border-zinc-800 rounded-xl p-6 transition-all hover:border-zinc-700;
+}
+
+.table-row {
+  @apply border-b border-zinc-800 hover:bg-zinc-900/50 transition-colors;
+}
+
+.signal-positive {
+  @apply bg-emerald-500/10 text-emerald-400 border-emerald-500/30;
+}
+
+.signal-warning {
+  @apply bg-yellow-500/10 text-yellow-400 border-yellow-500/30;
+}
+
+.signal-negative {
+  @apply bg-red-500/10 text-red-400 border-red-500/30;
+}
+
+.coin-logo {
+  @apply w-8 h-8 rounded-full border border-zinc-700;
+}
+
+.tab {
+  @apply px-4 py-2 text-sm font-medium rounded-lg transition-all;
+}
+
+.tab-active {
+  @apply bg-white text-zinc-950;
+}
+
+.tab-inactive {
+  @apply text-zinc-400 hover:text-white hover:bg-zinc-800;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #52525b;
+}
+
+/* Recharts tooltip */
+.recharts-tooltip {
+  background: #18181b !important;
+  border: 1px solid #3f3f46 !important;
+  border-radius: 8px;
+}
